@@ -1,1 +1,1 @@
-Wiki for **vagrant-docker-swarm-vmware**. Pages use GitHub wiki Markdown (`[[Page Name]]`). See [[Wiki Setup]] to publish.
+Docker CE lab on VMware Workstation — [[Home]] · [[Getting Started]] · [[Troubleshooting]]
