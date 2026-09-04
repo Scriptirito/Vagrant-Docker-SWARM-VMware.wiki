@@ -1,0 +1,5 @@
+# Local wiki working tree
+.DS_Store
+Thumbs.db
+*.swp
+*~
